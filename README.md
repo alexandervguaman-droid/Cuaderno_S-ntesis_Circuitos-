@@ -5,6 +5,7 @@
 - **Asignatura:** Diseño de Circuitos (`E2C2A1`)
 - **Ciclo:** 2 (Período académico septiembre 2026 – marzo 2027)
 - **Docente:** Ing. Luis Darío Sinche Cueva, Mgtr.
+- **Estudiante:** Alexander Ventura Guaman Puli
 
 ---
 
